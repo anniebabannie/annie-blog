@@ -1,17 +1,17 @@
-# fly.toml app configuration file generated for annie-blog on 2024-04-22T16:49:59-07:00
+# fly.toml app configuration file generated for annie-blog-qcmrkq on 2025-12-17T20:32:59Z
 #
 # See https://fly.io/docs/reference/configuration/ for information about how to use this file.
 #
 
-app = 'annie-blog'
-primary_region = 'sea'
+app = 'annie-blog-qcmrkq'
+primary_region = 'iad'
 
 [build]
 
 [http_service]
   internal_port = 4321
   force_https = true
-  auto_stop_machines = true
+  auto_stop_machines = 'stop'
   auto_start_machines = true
   min_machines_running = 0
   processes = ['app']
@@ -20,3 +20,4 @@ primary_region = 'sea'
   memory = '1gb'
   cpu_kind = 'shared'
   cpus = 1
+  memory_mb = 1024
